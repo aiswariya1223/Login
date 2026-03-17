@@ -1,0 +1,11 @@
+
+.instaBg{
+  background-image: url(https://img.freepik.com/premium-photo/vivid-blurred-colorful-wallpaper-background_604624-2927.jpg?semt=ais_hybrid&w=740&q=80);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+input[placeholder]{
+  color: black;
+  font-weight: 500;
+}
